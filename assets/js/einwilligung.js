@@ -1,11 +1,11 @@
 /* Einwilligung (ADR 0007): Google Tag Manager lädt erst, wenn im Banner von CookieScript
-   die Kategorie "performance" oder "targeting" erlaubt ist. Vorher geht keine Anfrage an Google.
+   die Kategorie "performance" erlaubt ist (im Container läuft nur Google Analytics 4). Vorher geht keine Anfrage an Google.
    Schnittstelle: VianuEinwilligung.erlaubt(kategorien), VianuEinwilligung.pruefe().
    Events und currentState() stammen aus dem Banner-Skript von CookieScript (Stand 18.12.2026). */
 (function () {
   "use strict";
   var GTM_ID = "GTM-MX4ST532";
-  var FREIGABE = ["performance", "targeting"];
+  var FREIGABE = ["performance"];
   var geladen = false;
 
   window.dataLayer = window.dataLayer || [];
