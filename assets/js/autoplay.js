@@ -68,6 +68,7 @@
 
   function initAutoplay(video) {
     if (!video || !sollAutoplay(umgebungAusBrowser())) return;
+    video.setAttribute("data-autoplay", ""); // für videomessung.js: dieser Start kam nicht von der Person
     video.muted = true;
     video.loop = true;
     video.preload = "auto";
