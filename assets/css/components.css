@@ -2480,3 +2480,5 @@ main:focus { outline: none; }
   .messwert__vorn, .messwert__hinten, .studienkarte .dreh__vorn, .studienkarte .dreh__hinten { align-items: center; text-align: center; }
   .messwert__bild { margin-inline: auto; }
 }
+/* Link "Cookie-Einstellungen" im Fuß ist ein Knopf (ADR 0007), sieht aus wie die Links daneben */
+button.textlink { background: none; border: 0; padding: 3px 0; min-height: 24px; text-decoration: underline; cursor: pointer; }

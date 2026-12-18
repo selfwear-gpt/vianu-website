@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.cookie-script.com/s/3493e6acb1b31fb366ee43244c39e4fd.js" charset="UTF-8"></script>
 <title>Privacy notice | VIANU</title>
 <meta name="description" content="Privacy notice of VIANU. What this site stores and sends, and which details are still to follow.">
 <meta name="robots" content="noindex">
@@ -35,6 +36,7 @@
 <script src="../assets/js/texte.js" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <script src="../assets/js/position.js" defer></script>
+<script src="../assets/js/einwilligung.js" defer></script>
 </head>
 <body>
 <a class="sprung" href="#inhalt">Skip to content</a>
@@ -131,10 +133,10 @@
       <p>The data that you send to us by contact requests remains with us until you ask us to delete it, withdraw your consent to storage or the purpose for the data storage no longer applies (for example after your matter has been fully handled). Mandatory statutory provisions, in particular statutory retention periods, remain unaffected.</p>
       <h2>4. What this site stores and sends</h2>
       <ul class="recht__aussagen">
-        <li>This site sets no cookies.</li>
-        <li>This site uses no analytics or tracking services.</li>
+        <li>This site sets cookies only for the CookieScript consent banner and, if you agree, through Google Tag Manager (section 7).</li>
+        <li>Analytics and marketing services load only after your consent. Without consent, no request goes to Google.</li>
         <li>What you enter in forms stays in your browser's memory, for this tab only, until you close it. That way we pre-fill forms on this site for you. Nothing is sent while this happens.</li>
-        <li>Fonts, scripts and images load from the site's own server. Loading the site makes no connection to third-party servers.</li>
+        <li>The site's fonts, scripts and images load from its own server. When the page loads, your browser also connects to CookieScript so that the consent banner appears. Other third-party servers only after your consent.</li>
         <li>The name you type into the name insole stays in your browser and is not sent.</li>
         <li>The buttons for copying a link or text use only the clipboard of your device.</li>
         <li>Links that employees pass on to their employer contain the addition quelle=mitarbeitende. It contains no details about people, and the site does not evaluate it.</li>
@@ -152,6 +154,12 @@
       <dl class="recht__liste">
         <div class="recht__zeile"><dt class="etikett">Photos of the foot capture</dt><dd>The photos of the foot capture are processed in the EU, on servers of Hetzner Online GmbH. Our partner SELFWEAR AI also runs its processing on European servers at Hetzner. The photos are used only to make the insole and are deleted after production. VIANU, its manufacturing partners and SELFWEAR AI can see them. Anything that has gone into the learning system of SELFWEAR AI can no longer be traced back to individuals.</dd></div>
       </dl>
+      <h2>7. Cookies and consent</h2>
+      <dl class="recht__liste">
+        <div class="recht__zeile"><dt class="etikett">Consent banner</dt><dd>On your first visit, a banner asks which cookies you allow. For this your browser loads a script from CookieScript (cdn.cookie-script.com). The provider is Objectis, UAB, Vilnius, Lithuania. CookieScript stores your choice in the cookie "CookieScriptConsent" in your browser, for 30 days. As proof of your consent, CookieScript may log a random key, your choice, the shortened IP address, date and time, the page and the browser. The legal basis is Art. 6 para. 1 lit. c GDPR in conjunction with section 25 para. 1 TDDDG, because we must obtain and prove your consent.</dd></div>
+        <div class="recht__zeile"><dt class="etikett">Google Tag Manager</dt><dd>Google Tag Manager loads only when you allow "Performance" or "Targeting" in the banner. The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Google Tag Manager loads further services, which the banner lists under the allowed categories. Google may transfer data to the USA in the process. Google LLC is certified under the EU-US Data Privacy Framework. The legal basis is your consent (Art. 6 para. 1 lit. a GDPR, section 25 para. 1 TDDDG).</dd></div>
+        <div class="recht__zeile"><dt class="etikett">Withdrawal</dt><dd>Use "Cookie settings" in the footer of every page to change or withdraw your choice at any time. After a withdrawal the page reloads without Google Tag Manager.</dd></div>
+      </dl>
       <p class="etikett">Source of the legal texts: <a class="textlink" href="https://www.e-recht24.de" target="_blank" rel="noopener">eRecht24</a></p>
     </div>
   </section>
@@ -165,6 +173,7 @@
       <nav class="fuss__recht" aria-label="Legal">
         <a class="textlink textlink--hell" href="impressum.html">Legal notice</a>
         <a class="textlink textlink--hell" href="datenschutz.html">Privacy</a>
+        <button type="button" class="textlink textlink--hell" data-cookie-einstellungen hidden>Cookie settings</button>
       </nav>
       <a class="textlink textlink--hell" href="b2b/">For companies</a>
     </div>

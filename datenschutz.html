@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.cookie-script.com/s/3493e6acb1b31fb366ee43244c39e4fd.js" charset="UTF-8"></script>
 <title>Datenschutzerklärung | VIANU</title>
 <meta name="description" content="Datenschutzerklärung von VIANU. Was diese Seite speichert und sendet, und welche Angaben noch folgen.">
 <meta name="robots" content="noindex">
@@ -35,6 +36,7 @@
 <script src="assets/js/texte.js" defer></script>
 <script src="assets/js/site.js" defer></script>
 <script src="assets/js/position.js" defer></script>
+<script src="assets/js/einwilligung.js" defer></script>
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
@@ -131,10 +133,10 @@
       <p>Die von Ihnen an uns per Kontaktanfragen übersandten Daten verbleiben bei uns, bis Sie uns zur Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die Datenspeicherung entfällt (z. B. nach abgeschlossener Bearbeitung Ihres Anliegens). Zwingende gesetzliche Bestimmungen, insbesondere gesetzliche Aufbewahrungsfristen, bleiben unberührt.</p>
       <h2>4. Was diese Seite speichert und sendet</h2>
       <ul class="recht__aussagen">
-        <li>Diese Seite setzt keine Cookies.</li>
-        <li>Diese Seite nutzt keine Analyse- und Tracking-Dienste.</li>
+        <li>Cookies setzt diese Seite nur für das Einwilligungsbanner von CookieScript und, wenn Sie zustimmen, über Google Tag Manager (Abschnitt 7).</li>
+        <li>Analyse- und Marketingdienste laden erst nach Ihrer Einwilligung. Ohne Einwilligung geht keine Anfrage an Google.</li>
         <li>Ihre Eingaben in Formularen bleiben im Speicher Ihres Browsers, nur für diesen Tab, bis Sie ihn schließen. So füllen wir Formulare dieser Seite für Sie vor. Die Angaben werden dabei nicht gesendet.</li>
-        <li>Schriften, Skripte und Bilder laden vom eigenen Server der Seite. Beim Laden der Seite gibt es keine Verbindung zu Fremdservern.</li>
+        <li>Schriften, Skripte und Bilder der Seite laden vom eigenen Server. Beim Laden verbindet sich Ihr Browser außerdem mit CookieScript, damit das Einwilligungsbanner erscheint. Andere Fremdserver erst nach Ihrer Einwilligung.</li>
         <li>Der Name, den Sie in die Namenssohle tippen, bleibt in Ihrem Browser und wird nicht gesendet.</li>
         <li>Die Tasten zum Kopieren eines Links oder Textes nutzen nur die Zwischenablage Ihres Geräts.</li>
         <li>Links, die Mitarbeitende an ihren Arbeitgeber weitergeben, enthalten den Zusatz quelle=mitarbeitende. Er enthält keine Angaben zu Personen, und die Seite wertet ihn nicht aus.</li>
@@ -152,6 +154,12 @@
       <dl class="recht__liste">
         <div class="recht__zeile"><dt class="etikett">Fotos der Fußerfassung</dt><dd>Die Fotos der Fußerfassung werden in der EU verarbeitet, auf Servern der Hetzner Online GmbH. Auch der Partner SELFWEAR AI betreibt seine Verarbeitung auf europäischen Servern bei Hetzner. Die Fotos werden nur für die Anfertigung der Sohle verwendet und nach der Herstellung gelöscht. Sehen können sie VIANU, ihre Fertigungspartner und SELFWEAR AI. Was in das lernende System von SELFWEAR AI eingeflossen ist, lässt keine Rückschlüsse mehr auf einzelne Personen zu.</dd></div>
       </dl>
+      <h2>7. Cookies und Einwilligung</h2>
+      <dl class="recht__liste">
+        <div class="recht__zeile"><dt class="etikett">Einwilligungsbanner</dt><dd>Beim ersten Besuch fragt ein Banner, welche Cookies Sie erlauben. Dafür lädt Ihr Browser ein Skript von CookieScript (cdn.cookie-script.com). Anbieter ist Objectis, UAB, Vilnius, Litauen. Ihre Wahl speichert CookieScript im Cookie "CookieScriptConsent" in Ihrem Browser, für 30 Tage. Zum Nachweis Ihrer Einwilligung kann CookieScript einen zufälligen Schlüssel, Ihre Wahl, die gekürzte IP-Adresse, Datum und Uhrzeit, die Seite und den Browser protokollieren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. c DSGVO in Verbindung mit § 25 Abs. 1 TDDDG, denn wir müssen Ihre Einwilligung einholen und nachweisen.</dd></div>
+        <div class="recht__zeile"><dt class="etikett">Google Tag Manager</dt><dd>Google Tag Manager lädt erst, wenn Sie im Banner "Performance" oder "Targeting" erlauben. Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Google Tag Manager lädt weitere Dienste, die im Banner unter den erlaubten Kategorien aufgeführt sind. Dabei kann Google Daten in die USA übertragen. Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG).</dd></div>
+        <div class="recht__zeile"><dt class="etikett">Widerruf</dt><dd>Über "Cookie-Einstellungen" im Fuß jeder Seite ändern oder widerrufen Sie Ihre Wahl jederzeit. Nach einem Widerruf lädt die Seite neu, ohne Google Tag Manager.</dd></div>
+      </dl>
       <p class="etikett">Quelle der Rechtstexte: <a class="textlink" href="https://www.e-recht24.de" target="_blank" rel="noopener">eRecht24</a></p>
     </div>
   </section>
@@ -165,6 +173,7 @@
       <nav class="fuss__recht" aria-label="Rechtliches">
         <a class="textlink textlink--hell" href="impressum.html">Impressum</a>
         <a class="textlink textlink--hell" href="datenschutz.html">Datenschutz</a>
+        <button type="button" class="textlink textlink--hell" data-cookie-einstellungen hidden>Cookie-Einstellungen</button>
       </nav>
       <a class="textlink textlink--hell" href="b2b/">Für Unternehmen</a>
     </div>
