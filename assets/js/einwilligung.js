@@ -1,10 +1,10 @@
-/* Einwilligung (ADR 0008): Google Tag Manager lädt erst, wenn im Banner von CookieScript
-   die Kategorie "performance" erlaubt ist (im Container läuft nur Google Analytics 4). Vorher geht keine Anfrage an Google.
-   Schnittstelle: VianuEinwilligung.erlaubt(kategorien), VianuEinwilligung.pruefe(), VianuEinwilligung.aktiv() (Google Tag Manager geladen).
+/* Einwilligung (ADR 0008): Google Analytics 4 lädt direkt (gtag.js, ohne Google Tag Manager) erst, wenn im Banner
+   von CookieScript die Kategorie "performance" erlaubt ist. Vorher geht keine Anfrage an Google.
+   Schnittstelle: VianuEinwilligung.erlaubt(kategorien), VianuEinwilligung.pruefe(), VianuEinwilligung.aktiv() (Google Analytics geladen).
    Events und currentState() stammen aus dem Banner-Skript von CookieScript (Stand 18.12.2026). */
 (function () {
   "use strict";
-  var GTM_ID = "GTM-MX4ST532";
+  var GA_ID = "G-S0T51NT25Z";
   var FREIGABE = ["performance"];
   var geladen = false;
 
@@ -26,14 +26,16 @@
     };
   }
 
-  function ladeGtm(kategorien) {
+  function ladeAnalytics(kategorien) {
     if (geladen) return;
     geladen = true;
+    window.gtag = gtag;
     gtag("consent", "update", zustand(kategorien));
-    window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+    gtag("js", new Date());
+    gtag("config", GA_ID);
     var s = document.createElement("script");
     s.async = true;
-    s.src = "https://www.googletagmanager.com/gtm.js?id=" + GTM_ID;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
     document.head.appendChild(s);
   }
 
@@ -49,9 +51,9 @@
     if (kategorien === null) return;
     if (erlaubt(kategorien)) {
       if (geladen) gtag("consent", "update", zustand(kategorien));
-      else ladeGtm(kategorien);
+      else ladeAnalytics(kategorien);
     } else if (geladen) {
-      // Widerruf: Google bekommt "denied", nach dem Neuladen ist Google Tag Manager nicht mehr auf der Seite.
+      // Widerruf: Google bekommt "denied", nach dem Neuladen ist Google Analytics nicht mehr auf der Seite.
       gtag("consent", "update", zustand([]));
       window.location.reload();
     }
