@@ -2815,3 +2815,14 @@ body[data-ton="gelb"] { background-color: color-mix(in srgb, var(--farbe-beige) 
 .geschichte__zitat p:first-of-type { font-size: clamp(1.25rem, 2vw, 1.6rem); }
 .rubrik dd { min-width: 0; hyphens: auto; overflow-wrap: break-word; }
 .sorgen__eintrag--1 .sorge__kurz { font-size: clamp(0.95rem, 1.35vw, 1.25rem); }
+
+/* ---------- Runde 3: Programm-Bühne ----------
+   In der Bühne sind Tinte und Papier getauscht. Schritte und Kacheln brauchen trotzdem dunkelrote Schrift.
+   Die drehbaren Kacheln bekommen einen Rand, damit sie sich vom Grund abheben und als Karten erkennbar sind. */
+.reise__buehne .schritte3__punkt,
+.reise__buehne .messwerte--flip .messwert:nth-child(n) .messwert__vorn,
+.reise__buehne .messwerte--flip .messwert:nth-child(n) .messwert__hinten { color: var(--farbe-rot); }
+.reise__buehne .messwert--dreh .messwert__vorn,
+.reise__buehne .messwert--dreh .messwert__hinten { border: 2px solid var(--farbe-rot); }
+/* Schriftzug auf der Sohle (Mitarbeitende): Stack Sans ist breiter als die alte Schrift, kleiner setzen, damit er in die Sohle passt */
+.roddy__marke { font-size: 13px; letter-spacing: 0.02em; }
