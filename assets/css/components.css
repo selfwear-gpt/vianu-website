@@ -2713,3 +2713,105 @@ body[data-ton="gelb"] { background-color: color-mix(in srgb, var(--farbe-beige) 
   .flaeche:not(.flaeche--rot):not(.kurz)::after { content: none; }
   .rolle.flaeche { padding-top: var(--abstand-5); }
 }
+
+/* =====================================================================================================
+   Feinschliff Runde 2 (18.12.2026)
+   ===================================================================================================== */
+
+/* Kennzahlen-Leiste: die großen Wörter sind für die breitere Schrift kleiner, die Spalten haben Abstand */
+.kurz__liste { column-gap: clamp(16px, 2.5vw, 40px); }
+.kurz__wort { font-size: clamp(1.1rem, 1.6vw, 1.5rem); hyphens: manual; }
+.kurz__punkt { min-width: 0; }
+/* Sorgenfuß, Messwerte, Faktenliste: Überschriften passen in ihre Felder */
+.sorge__kurz { font-size: clamp(1rem, 1.55vw, 1.4rem); hyphens: auto; }
+.sorgen__eintrag--3 .sorge__kurz { font-size: clamp(0.95rem, 1.35vw, 1.2rem); }
+.messwert__frage { font-size: clamp(1.05rem, 1.4vw, 1.3rem); hyphens: auto; }
+.rubriken dt { hyphens: auto; overflow-wrap: break-word; min-width: 0; }
+
+/* Rückseiten des Sorgenfußes: mehr Luft zum Rand, Frage etwas kleiner */
+.sorge__hinten { gap: var(--abstand-1); }
+.sorge__frage { font-size: clamp(0.8rem, 1.1vw, 0.98rem); }
+.sorgen__eintrag--2 .sorge__hinten { padding-top: clamp(1rem, 2.2vw, 1.75rem); }
+
+/* FAQ-Gruppenkopf: Tafel mit Luft statt enger Pille */
+.fragen__titel.etikett { border-radius: var(--radius-kachel); padding: var(--abstand-4) var(--abstand-5); line-height: 1.1; }
+
+/* Slogan der Startseiten etwas kräftiger */
+.hero__slogan { font-weight: 600; }
+
+/* Eingabefelder: fast weiß mit feinem Rand, Fokus dunkelrot */
+.name__feld, .weiter__feld, .formular__feld input[type="text"], .formular__feld input[type="email"], .formular__feld input[type="tel"], .formular__feld textarea, .formular__feld select, .chat__eingabe input {
+  border: 1px solid var(--farbe-gedaempft);
+  background: var(--farbe-feld);
+  color: var(--farbe-tinte);
+}
+.name__feld:focus-visible, .weiter__feld:focus-visible, .formular__feld input:focus-visible, .formular__feld textarea:focus-visible, .formular__feld select:focus-visible, .chat__eingabe input:focus-visible {
+  outline: 0;
+  border-color: var(--farbe-tinte);
+  box-shadow: 0 0 0 1px var(--farbe-tinte);
+}
+.formular__feld [aria-invalid="true"] { border: var(--kante) solid var(--farbe-tinte); }
+.kontakt__balken { border-radius: var(--radius-pille); overflow: hidden; }
+
+/* Telefon im Kontakt-Popup: alles mittig mit Innenabstand */
+.kontaktwahl__telefon { align-items: center; text-align: center; padding: var(--abstand-5); border-top: 0; }
+.kontaktwahl__knoepfe, .kontaktwahl__aktionen { justify-content: center; }
+
+/* Gründerzitat: Anführungszeichen direkt am ersten und letzten Wort, in Schriftgröße. So sitzen sie bei jedem Umbruch richtig. */
+.geschichte__zitat p:first-of-type::before, .geschichte__zitat p:first-of-type::after { position: static; display: inline; height: auto; margin: 0; font-size: 1em; line-height: inherit; top: auto; left: auto; }
+
+/* Gewählter Reiter, Schritt oder Knoten: dunkelroter Rand innen, Hover in Gedämpft */
+.reise__tab:hover, .ablauf__schritt:hover, .fluss--klick .fluss__knoten:hover, .fluss--karte .fluss__liste li:hover, .kachel:hover { box-shadow: inset 0 0 0 var(--kante) var(--farbe-gedaempft); }
+.reise__tab[aria-selected="true"], .ablauf__schritt[aria-pressed="true"], .fluss--klick .fluss__knoten[aria-pressed="true"], .fluss--karte .fluss__knoten[aria-pressed="true"], .kachel[aria-pressed="true"], .umfrage__antwort[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 var(--kante) var(--farbe-tinte);
+}
+.weg__station[aria-pressed="true"] .etikett { border: var(--kante) solid var(--farbe-tinte); border-radius: var(--radius-pille); padding: 0.2em 0.7em; }
+.sorge[data-aktiv="true"] .sorge__vorn, .sorge[data-aktiv="true"] .sorge__hinten { box-shadow: inset 0 0 0 var(--kante) var(--farbe-tinte); }
+
+/* In den hellen Bühnen gelten für Zeichnungen und Symbole wieder die normalen Farben */
+.weg__buehne svg, .reise__buehne svg { --farbe-tinte: var(--farbe-rot); --farbe-papier: var(--farbe-kachel); }
+
+/* Chat im Handy: Bildschirm in Beige, Roderich in Gelb, eigene Nachrichten in Pink */
+.chat__fenster { --farbe-papier: var(--farbe-beige); background: var(--farbe-beige); }
+.chat__blase { border: 0; }
+.chat__nachricht--roderich .chat__blase { background: var(--farbe-gelb); color: var(--farbe-tinte); }
+.chat__nachricht--rolle .chat__blase { background: var(--farbe-pink); color: var(--farbe-tinte); }
+
+/* Menü: gleichmäßige Abstände, etwas mehr Luft um Button und Sprache */
+.menue__liste { gap: var(--abstand-1); }
+.menue__rechts { gap: var(--abstand-3); }
+
+/* Was Sie von uns erhalten (Betriebsrat): Button mittig unter dem Text */
+.seitenfoto .dokument__knopf { grid-column: 1 / -1; justify-self: center; }
+
+/* Rückmeldung nach dem Kopieren: ein Erfolg erscheint als Chip */
+.teilen__status[data-ergebnis="ok"]:not(:empty), .weiter__status[data-ergebnis="ok"]:not(:empty) {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--abstand-2);
+  width: fit-content;
+  padding: 0.35em 0.9em;
+  border-radius: var(--radius-pille);
+  background: var(--farbe-rot);
+  color: var(--farbe-gelb);
+}
+/* Häkchen als Zeichnung, weil die Schriften das Zeichen nicht haben */
+.teilen__status[data-ergebnis="ok"]:not(:empty)::before, .weiter__status[data-ergebnis="ok"]:not(:empty)::before {
+  content: "";
+  flex: none;
+  width: 0.35em;
+  height: 0.65em;
+  margin: -0.15em 0.15em 0 0;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Die dritte Messwert-Kachel ist nicht mehr dunkel: ihr Symbol bekommt wieder die normalen Farben */
+.messwerte:not(.messwerte--rolle) .messwert:nth-child(3) .ico *, .messwerte--flip:not(.messwerte--rolle) .messwert:nth-child(3) .ico * { stroke: var(--farbe-tinte); }
+.messwerte:not(.messwerte--rolle) .messwert:nth-child(3) .ico .f-tinte, .messwerte--flip:not(.messwerte--rolle) .messwert:nth-child(3) .ico .f-tinte { fill: var(--farbe-tinte); }
+.messwerte:not(.messwerte--rolle) .messwert:nth-child(3) .ico .f-papier, .messwerte--flip:not(.messwerte--rolle) .messwert:nth-child(3) .ico .f-papier { fill: var(--farbe-kachel); }
+.messwerte:not(.messwerte--rolle) .messwert:nth-child(n) .ico .f-signal, .messwerte--flip:not(.messwerte--rolle) .messwert:nth-child(n) .ico .f-signal { fill: var(--farbe-naehe); stroke: var(--farbe-tinte); }
+.geschichte__zitat p:first-of-type { font-size: clamp(1.25rem, 2vw, 1.6rem); }
+.rubrik dd { min-width: 0; hyphens: auto; overflow-wrap: break-word; }
+.sorgen__eintrag--1 .sorge__kurz { font-size: clamp(0.95rem, 1.35vw, 1.25rem); }

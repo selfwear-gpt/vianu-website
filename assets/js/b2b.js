@@ -395,10 +395,11 @@
   function kopierenMit(text, status, ok, fehler, rueckfall) {
     function nicht() {
       status.textContent = fehler;
+      status.setAttribute("data-ergebnis", "fehler");
       if (rueckfall) rueckfall();
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function () { status.textContent = ok; }, nicht);
+      navigator.clipboard.writeText(text).then(function () { status.textContent = ok; status.setAttribute("data-ergebnis", "ok"); }, nicht);
     } else {
       nicht();
     }

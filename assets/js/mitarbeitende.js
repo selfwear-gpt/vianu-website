@@ -14,6 +14,7 @@
   function kopiere(text, status, linkFeld, meldung) {
     function geklappt() {
       status.textContent = meldung;
+      status.setAttribute("data-ergebnis", "ok");
       if (linkFeld) linkFeld.hidden = true;
     }
     function nichtGeklappt() {
@@ -24,6 +25,7 @@
         linkFeld.select();
       }
       status.textContent = window.VianuTexte.text("kopiert.fehler.link.du", null, status);
+      status.setAttribute("data-ergebnis", "fehler");
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(geklappt, nichtGeklappt);
@@ -262,7 +264,7 @@
     knopf.addEventListener("click", function () {
       var b2b = new URL("b2b/", window.VianuTeilen.linkFuerKollegen(document.baseURI)).href;
       var text = box.textContent.replace(window.VianuTexte.text("platzhalter.link", null, wurzel), b2b);
-      function geklappt() { status.textContent = window.VianuTexte.text("kopiert.text", null, wurzel); }
+      function geklappt() { status.textContent = window.VianuTexte.text("kopiert.text", null, wurzel); status.setAttribute("data-ergebnis", "ok"); }
       function nichtGeklappt() {
         var bereich = document.createRange();
         bereich.selectNodeContents(box);
@@ -270,6 +272,7 @@
         auswahl.removeAllRanges();
         auswahl.addRange(bereich);
         status.textContent = window.VianuTexte.text("kopiert.fehler.text.du", null, wurzel);
+        status.setAttribute("data-ergebnis", "fehler");
       }
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(geklappt, nichtGeklappt);
       else nichtGeklappt();
