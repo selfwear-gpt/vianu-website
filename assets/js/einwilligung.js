@@ -1,4 +1,4 @@
-/* Einwilligung (ADR 0007): Google Tag Manager lädt erst, wenn im Banner von CookieScript
+/* Einwilligung (ADR 0008): Google Tag Manager lädt erst, wenn im Banner von CookieScript
    die Kategorie "performance" erlaubt ist (im Container läuft nur Google Analytics 4). Vorher geht keine Anfrage an Google.
    Schnittstelle: VianuEinwilligung.erlaubt(kategorien), VianuEinwilligung.pruefe(), VianuEinwilligung.aktiv() (Google Tag Manager geladen).
    Events und currentState() stammen aus dem Banner-Skript von CookieScript (Stand 18.12.2026). */

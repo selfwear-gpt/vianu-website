@@ -36,6 +36,7 @@
 <link rel="stylesheet" href="../../assets/css/components.css">
 <script src="../../assets/js/texte.js" defer></script>
 <script src="../../assets/js/site.js" defer></script>
+<script src="../../assets/js/flaechen.js" defer></script>
 <script src="../../assets/js/position.js" defer></script>
 <script src="../../assets/js/fortschritt.js" defer></script>
 <script src="../../assets/js/scrollschritte.js" defer></script>
@@ -215,10 +216,10 @@
   </symbol>
 </svg>
 
-<header class="menue" data-menue>
+<header class="menue auf-dunkel" data-menue>
   <div class="behaelter">
     <div class="menue__innen">
-      <a class="menue__logo" href="#" aria-label="VIANU, home page">VIANU</a>
+      <a class="menue__logo" href="#" aria-label="VIANU, home page"><svg class="marke" viewBox="0 0 427.4 55.2" aria-hidden="true" focusable="false" fill="currentColor"><rect x="0" y="0" width="28.2" height="9.2" rx="3"/><rect x="62.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="166.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="0" width="28.2" height="9.2" rx="3"/><rect x="265.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="0" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="0" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="0" width="28.2" height="9.2" rx="3"/><rect x="6.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="55.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="147.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="185.6" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="11.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="50.4" y="30.7" width="28.3" height="9.2" rx="3"/><rect x="99.7" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="143.1" y="30.7" width="74.7" height="9.2" rx="3"/><rect x="234.5" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="31.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="46" width="28.2" height="9.2" rx="3"/><rect x="135.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="197.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="46" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="46" width="28.2" height="9.2" rx="3"/><rect x="368" y="46" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="46" width="28.2" height="9.2" rx="3"/></svg></a>
 
       <nav class="menue__nav" id="menue-nav" aria-label="Main menu" data-menue-nav data-offen="false">
         <ul class="menue__liste">
@@ -238,6 +239,7 @@
             </ul>
           </li>
           <li><a href="#faq">FAQ</a></li>
+          <li class="menue__nur-handy"><a href="../">For employees</a></li>
         </ul>
       </nav>
 
@@ -258,7 +260,7 @@
 
 <main id="inhalt" tabindex="-1">
 
-  <section class="hero" aria-labelledby="hero-titel">
+  <section class="hero flaeche flaeche--pink" aria-labelledby="hero-titel">
     <div class="behaelter">
       <div class="hero__raster">
         <div class="hero__text">
@@ -310,7 +312,7 @@
   </section>
 
   <section class="geschichte" id="geschichte" aria-labelledby="geschichte-titel">
-    <div class="geschichte__kopf auf-dunkel">
+    <div class="geschichte__kopf auf-dunkel flaeche flaeche--rot">
       <div class="behaelter">
         <div class="geschichte__band">
           <div class="geschichte__person">
@@ -326,7 +328,7 @@
       </div>
     </div>
 
-    <div class="geschichte__kapitel geschichte__kapitel--weg">
+    <div class="geschichte__kapitel geschichte__kapitel--weg flaeche flaeche--gelb">
       <div class="behaelter">
         <div class="weg" data-stationenweg>
           <h3 class="weg__titel">Let me explain…</h3>
@@ -453,7 +455,7 @@
       </div>
     </div>
 
-    <div class="geschichte__kapitel geschichte__kapitel--stimme stimmen" data-zurueckgestellt="stimmen" id="stimme-frueh" aria-labelledby="stimme-frueh-titel">
+    <div class="geschichte__kapitel geschichte__kapitel--stimme stimmen flaeche flaeche--pink" data-zurueckgestellt="stimmen" id="stimme-frueh" aria-labelledby="stimme-frueh-titel">
       <div class="behaelter">
         <div class="abschnitt__kopf"><h3 id="stimme-frueh-titel">How our customers see us</h3></div>
       <div class="stimmenpaar">
@@ -480,7 +482,7 @@
       </div>
     </div>
 
-    <div class="geschichte__kapitel" data-boden>
+    <div class="geschichte__kapitel flaeche flaeche--gelb" data-boden>
       <div class="behaelter">
         <div class="schicht__raster">
           <div class="schicht__text">
@@ -645,7 +647,7 @@
     </div>
   </section>
 
-  <section class="abschnitt" id="preis" aria-labelledby="preis-titel">
+  <section class="abschnitt flaeche flaeche--pink" id="preis" aria-labelledby="preis-titel">
     <div class="behaelter">
       <div class="abschnitt__kopf"><h2 id="preis-titel">Price</h2></div>
       <div class="preisrechner">
@@ -798,7 +800,7 @@
     </div>
   </section>
 
-  <section class="abschnitt" id="programm" aria-labelledby="programm-titel">
+  <section class="abschnitt flaeche flaeche--gelb" id="programm" aria-labelledby="programm-titel">
     <div class="behaelter">
       <div class="abschnitt__kopf">
         <h2 id="programm-titel">What you get</h2>
@@ -879,7 +881,7 @@
     </div>
   </section>
 
-  <section class="abschnitt" id="faq" aria-labelledby="faq-titel">
+  <section class="abschnitt flaeche flaeche--pink" id="faq" aria-labelledby="faq-titel">
     <div class="behaelter">
       <div class="abschnitt__kopf"><h2 id="faq-titel">FAQ</h2></div>
       <div class="fragen__bereich">
@@ -1191,7 +1193,7 @@
 <footer class="fuss auf-dunkel">
   <div class="behaelter">
     <div class="fuss__innen">
-      <a class="fuss__logo" href="#">VIANU</a>
+      <a class="fuss__logo" href="#"><span class="sr-nur">VIANU</span><svg class="marke marke--fuss" viewBox="0 0 427.4 55.2" aria-hidden="true" focusable="false" fill="currentColor"><rect x="0" y="0" width="28.2" height="9.2" rx="3"/><rect x="62.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="166.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="0" width="28.2" height="9.2" rx="3"/><rect x="265.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="0" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="0" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="0" width="28.2" height="9.2" rx="3"/><rect x="6.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="55.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="147.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="185.6" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="11.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="50.4" y="30.7" width="28.3" height="9.2" rx="3"/><rect x="99.7" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="143.1" y="30.7" width="74.7" height="9.2" rx="3"/><rect x="234.5" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="31.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="46" width="28.2" height="9.2" rx="3"/><rect x="135.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="197.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="46" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="46" width="28.2" height="9.2" rx="3"/><rect x="368" y="46" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="46" width="28.2" height="9.2" rx="3"/></svg></a>
       <nav class="fuss__recht" aria-label="Legal">
         <a class="textlink textlink--hell" href="../impressum.html">Legal notice</a>
         <a class="textlink textlink--hell" href="../datenschutz.html">Privacy</a>

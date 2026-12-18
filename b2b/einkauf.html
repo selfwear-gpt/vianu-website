@@ -34,6 +34,7 @@
 <link rel="stylesheet" href="../assets/css/components.css">
 <script src="../assets/js/texte.js" defer></script>
 <script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/flaechen.js" defer></script>
 <script src="../assets/js/position.js" defer></script>
 <script src="../assets/js/fortschritt.js" defer></script>
 <script src="../assets/js/formular.js" defer></script>
@@ -176,10 +177,10 @@
   </symbol>
 </svg>
 
-<header class="menue" data-menue>
+<header class="menue auf-dunkel" data-menue>
   <div class="behaelter">
     <div class="menue__innen">
-      <a class="menue__logo" href="./" aria-label="VIANU, zur Startseite">VIANU</a>
+      <a class="menue__logo" href="./" aria-label="VIANU, zur Startseite"><svg class="marke" viewBox="0 0 427.4 55.2" aria-hidden="true" focusable="false" fill="currentColor"><rect x="0" y="0" width="28.2" height="9.2" rx="3"/><rect x="62.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="166.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="0" width="28.2" height="9.2" rx="3"/><rect x="265.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="0" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="0" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="0" width="28.2" height="9.2" rx="3"/><rect x="6.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="55.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="147.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="185.6" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="11.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="50.4" y="30.7" width="28.3" height="9.2" rx="3"/><rect x="99.7" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="143.1" y="30.7" width="74.7" height="9.2" rx="3"/><rect x="234.5" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="31.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="46" width="28.2" height="9.2" rx="3"/><rect x="135.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="197.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="46" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="46" width="28.2" height="9.2" rx="3"/><rect x="368" y="46" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="46" width="28.2" height="9.2" rx="3"/></svg></a>
 
       <nav class="menue__nav" id="menue-nav" aria-label="Hauptmenü" data-menue-nav data-offen="false">
         <ul class="menue__liste">
@@ -199,6 +200,7 @@
             </ul>
           </li>
           <li><a href="./#faq">FAQ</a></li>
+          <li class="menue__nur-handy"><a href="../">Für Mitarbeitende</a></li>
         </ul>
       </nav>
 
@@ -219,11 +221,11 @@
 
 <main id="inhalt" tabindex="-1">
 
-  <section class="hero rolle einseiter" aria-labelledby="hero-titel">
+  <section class="hero rolle einseiter flaeche flaeche--pink" aria-labelledby="hero-titel">
     <div class="behaelter">
       <div class="rolle__raster">
         <div class="hero__text">
-          <p class="etikett druck-nur">VIANU</p>
+          <p class="druck-nur druck-marke"><span class="sr-nur">VIANU</span><svg class="marke marke--druck" viewBox="0 0 427.4 55.2" aria-hidden="true" focusable="false" fill="currentColor"><rect x="0" y="0" width="28.2" height="9.2" rx="3"/><rect x="62.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="166.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="0" width="28.2" height="9.2" rx="3"/><rect x="265.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="0" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="0" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="0" width="28.2" height="9.2" rx="3"/><rect x="6.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="55.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="147.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="185.6" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="11.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="50.4" y="30.7" width="28.3" height="9.2" rx="3"/><rect x="99.7" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="143.1" y="30.7" width="74.7" height="9.2" rx="3"/><rect x="234.5" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="31.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="46" width="28.2" height="9.2" rx="3"/><rect x="135.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="197.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="46" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="46" width="28.2" height="9.2" rx="3"/><rect x="368" y="46" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="46" width="28.2" height="9.2" rx="3"/></svg></p>
           <p class="etikett rolle__ueber">Wer entscheidet mit? </p>
           <h1 id="hero-titel">Einkauf</h1>
           <p class="rolle__lead">VIANU fertigt individuelle Einlegesohlen für Beschäftigte, die viele Stunden stehen und gehen. Sie steuern Lieferanten und Beschaffung für mehrere Standorte. Ein Pilot mit 10 Paaren zeigt, ob Bestellung und Lieferung ohne Sonderfall laufen.</p>
@@ -277,7 +279,7 @@
           </div>
   </section>
 
-  <section class="abschnitt" id="brief" aria-labelledby="brief-titel">
+  <section class="abschnitt flaeche flaeche--gelb" id="brief" aria-labelledby="brief-titel">
     <div class="behaelter">
       <div class="chat" data-chat>
         <div class="chat__buehne">
@@ -363,7 +365,7 @@
     </div>
   </section>
 
-  <section class="abschnitt" id="stimme" data-zurueckgestellt="stimmen" aria-labelledby="stimme-titel">
+  <section class="abschnitt flaeche flaeche--pink" id="stimme" data-zurueckgestellt="stimmen" aria-labelledby="stimme-titel">
     <div class="behaelter">
       <div class="abschnitt__kopf"><h2 id="stimme-titel">So sehen unsere Kunden uns</h2></div>
       <div class="stimmenpaar">
@@ -413,7 +415,7 @@
     </div>
   </section>
 
-  <section class="abschnitt" id="fragen-rolle" aria-labelledby="fragen-titel">
+  <section class="abschnitt flaeche flaeche--pink" id="fragen-rolle" aria-labelledby="fragen-titel">
     <div class="behaelter">
       <div class="abschnitt__kopf"><h2 id="fragen-titel">Häufige Fragen</h2></div>
       <div class="fragen__bereich">
@@ -696,7 +698,7 @@
 <footer class="fuss auf-dunkel">
   <div class="behaelter">
     <div class="fuss__innen">
-      <a class="fuss__logo" href="./">VIANU</a>
+      <a class="fuss__logo" href="./"><span class="sr-nur">VIANU</span><svg class="marke marke--fuss" viewBox="0 0 427.4 55.2" aria-hidden="true" focusable="false" fill="currentColor"><rect x="0" y="0" width="28.2" height="9.2" rx="3"/><rect x="62.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="166.4" y="0" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="0" width="28.2" height="9.2" rx="3"/><rect x="265.7" y="0" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="0" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="0" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="0" width="28.2" height="9.2" rx="3"/><rect x="6.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="55.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="147.3" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="185.6" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="15.3" width="28.2" height="9.2" rx="3"/><rect x="11.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="50.4" y="30.7" width="28.3" height="9.2" rx="3"/><rect x="99.7" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="143.1" y="30.7" width="74.7" height="9.2" rx="3"/><rect x="234.5" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="30.7" width="28.2" height="9.2" rx="3"/><rect x="31.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="99.7" y="46" width="28.2" height="9.2" rx="3"/><rect x="135.2" y="46" width="28.2" height="9.2" rx="3"/><rect x="197.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="234.5" y="46" width="28.2" height="9.2" rx="3"/><rect x="296.9" y="46" width="28.2" height="9.2" rx="3"/><rect x="336.8" y="46" width="28.2" height="9.2" rx="3"/><rect x="368" y="46" width="28.2" height="9.2" rx="3"/><rect x="399.2" y="46" width="28.2" height="9.2" rx="3"/></svg></a>
       <nav class="fuss__recht" aria-label="Rechtliches">
         <a class="textlink textlink--hell" href="../impressum.html">Impressum</a>
         <a class="textlink textlink--hell" href="../datenschutz.html">Datenschutz</a>

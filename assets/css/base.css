@@ -26,9 +26,10 @@ h1, h2, h3 {
   font-family: var(--schrift-kopf);
   text-transform: uppercase;
   text-wrap: balance;
-  line-height: 0.95;
+  letter-spacing: var(--laufweite-kopf);
+  line-height: 1.02;
 }
-h1 { font-size: var(--schrift-groesse-display); font-weight: 800; line-height: 0.9; }
+h1 { font-size: var(--schrift-groesse-display); font-weight: 700; line-height: 0.98; }
 h2 { font-size: var(--schrift-groesse-h2); font-weight: 700; }
 h3 { font-size: var(--schrift-groesse-h3); font-weight: 700; }
 
@@ -48,9 +49,9 @@ h3 { font-size: var(--schrift-groesse-h3); font-weight: 700; }
   padding-inline: var(--seite-rand);
 }
 
-/* Sichtbarer Fokus: dunkel auf hellem Grund, Signal auf dunklem Grund */
+/* Sichtbarer Fokus: dunkel auf hellem Grund, Gelb auf dunklem Grund */
 :focus-visible { outline: 3px solid var(--farbe-tinte); outline-offset: 3px; }
-.auf-dunkel :focus-visible { outline-color: var(--farbe-signal); }
+.auf-dunkel :focus-visible { outline-color: var(--farbe-gelb); }
 
 .sr-nur {
   position: absolute;

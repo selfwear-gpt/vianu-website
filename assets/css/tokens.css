@@ -2,17 +2,30 @@
   Einzige Stelle für Farben, Schriften, Abstände und Radien.
   Alle anderen Dateien nutzen nur diese Rollennamen und enthalten keine Farbwerte.
   Farbwelt wechseln: nur die Werte hier ändern, dann `python3 scripts/check-tokens.py` ausführen.
-  Aktuelle Belegung: Farbwelt 3 "Rosa und Tannengrün" (siehe docs/design/farbwelten.md).
+  Aktuelle Belegung: Farbwelt 4 "VIANU-Marke" (Dezember 2026, siehe docs/design/farbwelten.md).
 */
 :root {
+  /* Markenfarben. Rot, Pink und das Gelb des Logos stammen aus den Logo-Dateien, Beige aus dem Markenleitfaden.
+     Das Gelb der Flächen ist auf Wunsch 15 % heller als im Logo (#EDF2A4). */
+  --farbe-rot: #442929;
+  --farbe-beige: #DEDAD3;
+  --farbe-gelb: #F0F4B2;
+  --farbe-pink: #F5C3F1;
+  /* Helle Tonstufen für Kacheln in einer Karte derselben Farbe (Kartenfarbe 55 % Richtung Weiß) */
+  --farbe-gelb-hell: #F8FADC;
+  --farbe-pink-hell: #FBE4F9;
+
   /* Farben nach Rolle */
-  --farbe-tinte: #0C3B31;        /* Text, dunkle Flächen, Menü im Mitarbeitenden-Bereich */
-  --farbe-papier: #F3F3EE;       /* Hintergrund, vor allem im B2B-Bereich */
-  --farbe-signal: #FF88BC;       /* Aktionen, Markierungen, große Flächen. Nie Textfarbe auf Hell */
-  --farbe-naehe: #FF88BC;        /* Menschen-Momente im Mitarbeitenden-Bereich, sparsam */
-  --farbe-gedaempft: #55605B;    /* Nebentext, Beschriftungen */
-  --farbe-linie: #D8D8D2;        /* Trennlinien ohne Bedienfunktion */
-  --farbe-auf-signal: var(--farbe-tinte);  /* Textfarbe auf Signal- und Nähe-Flächen */
+  --farbe-tinte: var(--farbe-rot);        /* Text, dunkle Flächen, Menü */
+  --farbe-papier: var(--farbe-beige);     /* Grund der Seite. In einer Karte steht hier die Kartenfarbe */
+  --farbe-signal: var(--farbe-gelb);      /* Akzent: Füllungen in Zeichnungen und Symbolen, in einer Karte die Gegenfarbe. Nie Textfarbe auf Hell */
+  --farbe-naehe: var(--farbe-pink);       /* Menschen-Momente, sparsam */
+  --farbe-gedaempft: #5E4444;             /* Nebentext, Beschriftungen */
+  --farbe-linie: #B8ADA6;                 /* Trennlinien ohne Bedienfunktion */
+  --farbe-auf-signal: var(--farbe-rot);   /* Textfarbe auf Signal-Flächen */
+  --farbe-knopf: var(--farbe-rot);        /* Buttons. Auf dunklen Flächen Gelb (components.css) */
+  --farbe-auf-knopf: var(--farbe-beige);  /* Schrift auf Buttons */
+  --farbe-kachel: var(--farbe-gelb);      /* Kacheln, Chips, Felder. In einer Karte die helle Tonstufe der Kartenfarbe */
 
   /* Produktbild der Sohle (nur für die Nachzeichnung im Platzhalter, bis es ein echtes Foto gibt) */
   --farbe-sohle-basis: #FC803A;
@@ -20,9 +33,9 @@
   --farbe-sohle-dunkel: #D8641C;
   --farbe-sohle-kante: #6C6C6C;
 
-  /* Schriften (Dateien in assets/fonts/, noch nicht eingebunden) */
-  --schrift-kopf: "Barlow Condensed", "Arial Narrow", sans-serif;
-  --schrift-text: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  /* Schriften (Dateien in assets/fonts/, eingebunden in fonts.css) */
+  --schrift-kopf: "Stack Sans Headline", "Helvetica Neue", Arial, sans-serif;
+  --schrift-text: "Stack Sans Text", "Helvetica Neue", Arial, sans-serif;
   --schrift-mono: "Space Mono", ui-monospace, Menlo, monospace;
 
   /* Abstandsskala */
@@ -35,18 +48,25 @@
   --abstand-7: 48px;
   --abstand-8: 80px;
 
-  /* Größenstufen der Schrift */
-  --schrift-groesse-display: clamp(3rem, 8.5vw, 6.75rem);
-  --schrift-groesse-h2: clamp(2rem, 4.5vw, 3.5rem);
-  --schrift-groesse-h3: clamp(1.4rem, 2.4vw, 1.9rem);
+  /* Größenstufen der Schrift (Stack Sans ist breiter als die frühere Barlow Condensed) */
+  --schrift-groesse-display: clamp(2.25rem, 6.4vw, 5.25rem);
+  --schrift-groesse-h2: clamp(1.75rem, 3.4vw, 2.75rem);
+  --schrift-groesse-h3: clamp(1.2rem, 1.9vw, 1.55rem);
   --schrift-groesse-text: 1.0625rem;
   --schrift-groesse-klein: 0.9375rem;
   --schrift-groesse-etikett: 0.72rem;
   --zeilenhoehe-text: 1.65;
+  --laufweite-kopf: -0.01em;
+
+  /* Rundungen in drei Stufen */
+  --radius-karte: 28px;          /* Abschnitte als Karte */
+  --radius-kachel: 16px;         /* Kacheln, Fotos, Video, Felder */
+  --radius-pille: 999px;         /* Buttons, Chips */
 
   /* Layout */
   --inhalt-max: 76rem;
   --seite-rand: clamp(16px, 4vw, 48px);
+  --karte-rand: clamp(8px, 1.2vw, 20px);   /* Abstand der Karten zum Fensterrand und zueinander */
   --menue-hoehe: 64px;
   --kante: 2px;
   --tippflaeche: 2.75rem;        /* kleinste Höhe und Breite eines Bedienelements auf dem Handy (44 px) */

@@ -1,7 +1,7 @@
 /*
   Videomessung: meldet, was Besuchende selbst mit einem Video tun, als Ereignis an Google Analytics
   (über den dataLayer von Google Tag Manager). Gemeldet wird nur, wenn Google Tag Manager nach Einwilligung
-  geladen ist (VianuEinwilligung.aktiv(), ADR 0007). Ohne Einwilligung wird nichts gesammelt.
+  geladen ist (VianuEinwilligung.aktiv(), ADR 0008). Ohne Einwilligung wird nichts gesammelt.
   Ereignisse (Namen wie bei der YouTube-Messung von GA4, damit sie in denselben Berichten landen):
     video_start     Person startet das Video selbst (nur ohne Autoplay, Autoplay setzt data-autoplay)
     video_ton_an    Person schaltet den Ton ein
